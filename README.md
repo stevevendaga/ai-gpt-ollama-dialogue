@@ -1,4 +1,4 @@
-# A conversation between GPT and Llama
+# AI dialogue between GPT and Llama
 
 Two chat models take turns with contrasting system prompts. Each sees its own earlier replies as assistant messages.
 
